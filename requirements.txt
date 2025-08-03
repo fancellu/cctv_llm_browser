@@ -1,0 +1,10 @@
+numpy>=2.3.1
+opencv_python>=4.8.0
+Pillow>=11.3.0
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+torchaudio==2.7.1+cu128
+tqdm>=4.67.1
+transformers>=4.53.1
+accelerate>=1.9.0
+pyarrow>=21.0.0
